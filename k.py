@@ -1,3 +1,4 @@
+##Кальтулятор с циклом while
 while True:
     try:
         num1 = float(input("Введите число "))
